@@ -36,7 +36,7 @@ This guide covers deploying the BlueRock Communicator → Slack Agent Availabili
    COMMUNICATOR_TOKEN=3551-d396b935d266baef848d3685d2b8132d
    QUEUE_NAME=A_Deudas_libres
    COMMUNICATOR_BASE_URL=https://api.1bluerock.com/v2
-   SLACK_WEBHOOK_URL=https://hooks.slack.com/services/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
+   SLACK_WEBHOOK_URL=https://hooks.slack.com/services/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
    POLL_SECONDS=20
    STARTUP_NOTIFY=false
    LOG_LEVEL=INFO
@@ -91,7 +91,7 @@ cp env.example .env
 COMMUNICATOR_BASE_URL=https://api.1bluerock.com/v2
 QUEUE_NAME=A_Deudas_libres
 COMMUNICATOR_TOKEN=3551-d396b935d266baef848d3685d2b8132d
-SLACK_WEBHOOK_URL=https://hooks.slack.com/services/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
+SLACK_WEBHOOK_URL=https://hooks.slack.com/services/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
 ```
 
 ### Windows Users
@@ -147,7 +147,7 @@ heroku create your-app-name
 ```bash
 heroku config:set COMMUNICATOR_TOKEN=3551-d396b935d266baef848d3685d2b8132d
 heroku config:set QUEUE_NAME=A_Deudas_libres
-heroku config:set SLACK_WEBHOOK_URL=https://hooks.slack.com/services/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
+heroku config:set SLACK_WEBHOOK_URL=https://hooks.slack.com/services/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
 heroku config:set POLL_SECONDS=20
 ```
 
@@ -182,7 +182,7 @@ Railway will automatically deploy on git push.
 | `COMMUNICATOR_BASE_URL` | ❌ | `https://api.1bluerock.com/v2` | API base URL |
 | `POLL_SECONDS` | ❌ | `20` | Polling interval |
 | `STARTUP_NOTIFY` | ❌ | `false` | Send startup message |
-| `SLACK_WEBHOOK_URL` | ✅ | - | Slack webhook URL: `https://hooks.slack.com/services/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` |
+| `SLACK_WEBHOOK_URL` | ✅ | - | Slack webhook URL: `https://hooks.slack.com/services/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` |
 | `PORT` | ❌ | `8080` | Application port (use `10000` for Render) |
 | `LOG_LEVEL` | ❌ | `INFO` | Logging level |
 
@@ -224,7 +224,7 @@ Expected response:
    - Check your `.env` file has the correct token: `3551-d396b935d266baef848d3685d2b8132d`
 
 2. **"No Slack configuration present"**
-   - Verify `SLACK_WEBHOOK_URL` is set to: `https://hooks.slack.com/services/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`
+   - Verify `SLACK_WEBHOOK_URL` is set to: `https://hooks.slack.com/services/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`
 
 3. **API authentication errors**
    - Verify your Bearer token is correct: `3551-d396b935d266baef848d3685d2b8132d`

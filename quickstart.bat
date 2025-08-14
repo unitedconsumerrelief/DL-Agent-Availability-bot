@@ -17,7 +17,7 @@ echo POLL_SECONDS=20 >> .env
 echo STARTUP_NOTIFY=false >> .env
 echo. >> .env
 echo # Slack Configuration >> .env
-echo SLACK_WEBHOOK_URL=https://hooks.slack.com/services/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 >> .env
+echo SLACK_WEBHOOK_URL=https://hooks.slack.com/services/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 >> .env
 echo. >> .env
 echo # Application Configuration >> .env
 echo # Use PORT=10000 for Render.com free tier, PORT=8080 for local development >> .env

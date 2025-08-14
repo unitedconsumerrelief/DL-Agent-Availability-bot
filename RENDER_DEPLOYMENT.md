@@ -57,7 +57,7 @@ Add these in the Render dashboard:
 COMMUNICATOR_TOKEN=3551-d396b935d266baef848d3685d2b8132d
 QUEUE_NAME=A_Deudas_libres
 COMMUNICATOR_BASE_URL=https://api.1bluerock.com/v2
-SLACK_WEBHOOK_URL=https://hooks.slack.com/services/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
+SLACK_WEBHOOK_URL=https://hooks.slack.com/services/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
 POLL_SECONDS=20
 STARTUP_NOTIFY=false
 LOG_LEVEL=INFO

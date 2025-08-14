@@ -46,7 +46,7 @@ cp env.example .env
 COMMUNICATOR_BASE_URL=https://api.1bluerock.com/v2
 QUEUE_NAME=A_Deudas_libres
 COMMUNICATOR_TOKEN=3551-d396b935d266baef848d3685d2b8132d
-SLACK_WEBHOOK_URL=https://hooks.slack.com/services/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
+SLACK_WEBHOOK_URL=https://hooks.slack.com/services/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
 ```
 
 ### 4. Run Locally
@@ -91,7 +91,7 @@ The app will start polling the BlueRock API every 20 seconds and send Slack noti
    COMMUNICATOR_TOKEN=3551-d396b935d266baef848d3685d2b8132d
    QUEUE_NAME=A_Deudas_libres
    COMMUNICATOR_BASE_URL=https://api.1bluerock.com/v2
-   SLACK_WEBHOOK_URL=https://hooks.slack.com/services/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
+   SLACK_WEBHOOK_URL=https://hooks.slack.com/services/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
    POLL_SECONDS=20
    STARTUP_NOTIFY=false
    LOG_LEVEL=INFO
@@ -239,7 +239,7 @@ python test_app.py
    - Check your `.env` file has the correct token: `3551-d396b935d266baef848d3685d2b8132d`
 
 2. **"No Slack configuration present"**
-   - Verify `SLACK_WEBHOOK_URL` is set to: `https://hooks.slack.com/services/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`
+   - Verify `SLACK_WEBHOOK_URL` is set to: `https://hooks.slack.com/services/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`
 
 3. **API authentication errors**
    - Verify your Bearer token is correct: `3551-d396b935d266baef848d3685d2b8132d`
